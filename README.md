@@ -89,10 +89,6 @@ The complete benchmark is kept private while the research is ongoing. It include
 
 It is available on request: please get in touch using the contact details on my resume.
 
-## Team
-
-Saurav Tiwari, Subodh Bhattarai, Swayam Chaulagain, Prajwal Selwal (Group 46).
-
 ## Key references
 
 - W. K. Wong, D. W. Cheung, B. Kao, N. Mamoulis. *Secure kNN Computation on Encrypted Databases.* ACM SIGMOD 2009. [doi:10.1145/1559845.1559862](https://doi.org/10.1145/1559845.1559862)
